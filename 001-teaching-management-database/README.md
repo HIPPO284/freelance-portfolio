@@ -1,10 +1,21 @@
-# 001 - Teaching Management Database
+# 001 - Course Enrollment and Grade Management Database
 
-A local teaching-management database with a Java desktop interface for viewing and maintaining records.
+## Description
 
-## Scope
+A database-design and implementation lab based on a school's course enrollment and teaching administration. The goal is to turn the requirements into a relational database, implement it in Microsoft SQL Server, and demonstrate database access through a simple application.
 
-Manage students, teachers, courses, course responsibilities, teaching sections, teaching assignments, enrollments, and grades. The database is the main component; the desktop application demonstrates database access and basic CRUD operations.
+The system manages:
+
+- Student and teacher records.
+- Courses, course responsibilities, and teaching assignments.
+- Students selecting multiple courses and courses accepting multiple students.
+- A grade for each student's course enrollment.
+
+The lab requires the full database-design workflow: requirements analysis, conceptual E-R modeling, logical table and view design, physical design, database implementation, and application connectivity. This includes keys and constraints, normalization, indexes, data and log storage, transactions, security, and a backup and recovery strategy.
+
+The required submission also includes conceptual, logical, and physical models made with PowerDesigner or another modeling tool, plus a lab report with design explanations and SQL Server operation screenshots. The Java Swing interface demonstrates viewing, adding, updating, and deleting database records; the database remains the main focus.
+
+The development and verification sections below describe the implemented database and application prototype, rather than claiming that every required model and report has been completed.
 
 ## Technology Application
 
