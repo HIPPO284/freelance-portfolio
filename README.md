@@ -1,9 +1,9 @@
-# Freelance Software Development Portfolio
+# Client Software Projects
 
-Software projects from my self-employed development work. Each project documents its scope, technologies, implementation, and verification.
+Selected projects from my self-employed software development work, with a focus on practical requirements, technology choices, and implementation.
 
 ## Projects
 
-| ID | Project | Scope | Technologies |
+| ID | Project | Description | Technologies |
 | --- | --- | --- | --- |
-| 001 | [Teaching Management Database](001-teaching-management-database/README.md) | Local database design and a desktop application for managing teaching records | SQL Server, T-SQL, Java, JDBC, Swing |
+| 001 | [Course Enrollment and Grade Management Database](001-teaching-management-database/README.md) | A SQL Server database-design lab for managing students, teachers, courses, enrollment, and grades, with a Java desktop interface for database operations. | SQL Server, T-SQL, Java, JDBC, Swing |
