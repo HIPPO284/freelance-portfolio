@@ -1,0 +1,13 @@
+# Unapproved local working code; publish only explicitly approved case materials.
+/Java/
+/SQL/
+/private/
+*.private.md
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+*.class
+target/
+out/
