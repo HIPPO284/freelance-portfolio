@@ -2,61 +2,22 @@
 
 ## Description
 
-A database-design and implementation lab based on a school's course enrollment and teaching administration. The goal is to turn the requirements into a relational database, implement it in Microsoft SQL Server, and demonstrate database access through a simple application.
+Three local implementations of a teaching management system for student and teacher records, courses, teaching assignments, enrollment, and grades. Each version includes Java application code and SQL Server scripts with its own demonstration dataset.
 
-The system manages:
+## Implementations
 
-- Student and teacher records.
-- Courses, course responsibilities, and teaching assignments.
-- Students selecting multiple courses and courses accepting multiple students.
-- A grade for each student's course enrollment.
+- **[1 - Desktop application](1/):** A Java Swing interface using JDBC to query and maintain database records.
+- **[2 - HTML web application](2/):** A Spring Boot backend with a plain HTML and JavaScript interface. Browser requests use REST endpoints, with database access handled by `NamedParameterJdbcTemplate`.
+- **[3 - React web application](3/):** A React frontend built with Vite, connected to a Spring Boot backend through REST endpoints.
 
-The lab requires the full database-design workflow: requirements analysis, conceptual E-R modeling, logical table and view design, physical design, database implementation, and application connectivity. This includes keys and constraints, normalization, indexes, data and log storage, transactions, security, and a backup and recovery strategy.
+All three support viewing, adding, updating, and deleting business records, plus read-only transcript, teaching-assignment, and course-grade reports.
 
-The required submission also includes conceptual, logical, and physical models made with PowerDesigner or another modeling tool, plus a lab report with design explanations and SQL Server operation screenshots. The Java Swing interface demonstrates viewing, adding, updating, and deleting database records; the database remains the main focus.
+## Technologies
 
-The development and verification sections below describe the implemented database and application prototype, rather than claiming that every required model and report has been completed.
+Java, Microsoft SQL Server, T-SQL, JDBC, Swing, Spring Boot, React, HTML, CSS, JavaScript, Maven, and Vite.
 
-## Technology Application
+## Database
 
-| Technology | Application |
-| --- | --- |
-| Microsoft SQL Server | Stores the relational data and enforces keys, relationships, and data constraints. |
-| T-SQL | Defines tables, indexes, views, triggers, and an enrollment stored procedure; provides sample data and reporting queries. |
-| Java | Implements the desktop application in a single source file. |
-| JDBC | Connects Java to the local database, binds query parameters, reads result sets, and manages transactions. |
-| Swing | Provides tables, input forms, and buttons for viewing, adding, updating, and deleting records. |
+The relational model uses seven business tables with primary and foreign keys, unique constraints, indexes, views, triggers, and an enrollment stored procedure. Parameterized queries and transactions protect data changes; database constraints enforce valid relationships, grade ranges, and enrollment rules.
 
-## Development
-
-- Structured the relational model around seven tables, separating courses from their teaching sections.
-- Represented course responsibility, teaching assignments, and student enrollment through related records.
-- Added primary keys, foreign keys, unique constraints, and indexes.
-- Enforced grade ranges and prevented duplicate enrollment in the same course.
-- Created views for student transcripts, teacher assignments, and course-grade statistics.
-- Prepared three SQL scripts: database creation, sample data, and queries.
-- Built a single-file Java application with parameterized SQL and transaction handling.
-- Kept the application local, using the existing Windows account for database authentication.
-
-## Project Layout
-
-```text
-SQL/
-  01_create.sql
-  02_data.sql
-  03_queries.sql
-Java/
-  Main.java
-  JDBC driver files
-```
-
-## Verification
-
-Tested locally against Microsoft SQL Server:
-
-- Read all management tables and reporting views.
-- Added, updated, and deleted temporary student records.
-- Created an enrollment record and verified that an unrecorded grade remains NULL.
-- Opened the Swing application and displayed records from the database.
-
-Source code is not published; client permission is pending.
+Each numbered folder contains `Java/` and `SQL/`. The SQL scripts create database objects, load demonstration data, and provide reporting queries. Database credentials are supplied through environment variables.
