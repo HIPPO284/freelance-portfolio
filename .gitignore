@@ -11,3 +11,10 @@
 *.class
 target/
 out/
+*.jar
+node_modules/
+dist/
+application-local.properties
+*.bak
+*.mdf
+*.ldf
